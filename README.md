@@ -190,3 +190,4 @@ est agrandie. Un petit processus d'arrière-plan, sans publicité ni télémétr
 > SmartScreen : **Informations complémentaires → Exécuter quand même**.
 
 [⬆️ English](#top) · [Deutsch](#deutsch)
+ 
