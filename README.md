@@ -192,3 +192,4 @@ est agrandie. Un petit processus d'arrière-plan, sans publicité ni télémétr
 [⬆️ English](#top) · [Deutsch](#deutsch)
  
  
+ 
